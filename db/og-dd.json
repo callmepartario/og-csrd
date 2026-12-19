@@ -875,7 +875,7 @@
     "<th class='og-nowrap' scope='row'>Type 1</th><td>Healer</td><td>Aid</td>",
     "<th class='og-nowrap' scope='row'>Type 1</th><td>Sage</td><td>Advise</td>",
     "<th class='og-nowrap' scope='row'>Type 1</th><td>Trader</td><td>Profit</td>",
-    "<th class='og-nowrap' scope='row'>Type 1</th><td>Potential follower</td><td>Companionsh</td>"
+    "<th class='og-nowrap' scope='row'>Type 1</th><td>Potential follower</td><td>Companionship</td>"
   ],
   "npctype2": [ 
     "<th class='og-nowrap' scope='row'>Type 2</th><td>Bandit</td><td>Extortion</td>",
@@ -913,7 +913,7 @@
     "<th class='og-nowrap' scope='row'>Type 2</th><td>Healer</td><td>Aid</td>",
     "<th class='og-nowrap' scope='row'>Type 2</th><td>Sage</td><td>Advise</td>",
     "<th class='og-nowrap' scope='row'>Type 2</th><td>Trader</td><td>Profit</td>",
-    "<th class='og-nowrap' scope='row'>Type 2</th><td>Potential follower</td><td>Companionsh</td>"
+    "<th class='og-nowrap' scope='row'>Type 2</th><td>Potential follower</td><td>Companionship</td>"
   ],
   "npcinsecurity": [
     "Height",
